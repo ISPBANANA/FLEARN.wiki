@@ -28,6 +28,10 @@ Welcome to the comprehensive documentation for **FLEARN**, an interactive learni
 - **[Contributing Guidelines](Contributing-Guidelines)** - How to contribute
 - **[Troubleshooting](Troubleshooting)** - Common issues and solutions
 
+### 🔒 **Security & Best Practices**
+- **[Security Guidelines](Security-Guidelines)** - **REQUIRED READING** - Critical security practices
+- **[Environment Setup](Getting-Started#environment-configuration)** - Secure configuration guide
+
 ## 📋 Project Overview
 
 FLEARN is built with a modern tech stack and follows microservices architecture:
@@ -132,11 +136,14 @@ docker compose up -d
 
 ## 📖 How to Use This Wiki
 
-1. **New to the project?** Start with [Getting Started Guide](Getting-Started)
-2. **Setting up development?** Follow [API Setup Guide](API-Setup-Guide)
-3. **Need to deploy?** Check [Docker & Deployment](Docker-Deployment)
-4. **Contributing code?** Read [Contributing Guidelines](Contributing-Guidelines)
-5. **Having issues?** Visit [Troubleshooting](Troubleshooting)
+> 🔒 **SECURITY FIRST**: Read [Security Guidelines](Security-Guidelines) before setting up or contributing to FLEARN!
+
+1. **🚨 FIRST**: Read [Security Guidelines](Security-Guidelines) - **MANDATORY**
+2. **New to the project?** Start with [Getting Started Guide](Getting-Started)
+3. **Setting up development?** Follow [API Setup Guide](API-Setup-Guide)
+4. **Need to deploy?** Check [Docker & Deployment](Docker-Deployment)
+5. **Contributing code?** Read [Contributing Guidelines](Contributing-Guidelines)
+6. **Having issues?** Visit [Troubleshooting](Troubleshooting)
 
 **💡 Pro Tip**: Use the wiki sidebar for quick navigation between sections!
 
