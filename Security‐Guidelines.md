@@ -28,7 +28,7 @@ POSTGRES_PASSWORD=123456
 MONGO_PASSWORD=password
 
 # DON'T - Real secrets in examples
-AUTH0_CLIENT_ID=lcf2KrgpqZCw0XzHtKvOn1cCTnDJQH1m
+AUTH0_CLIENT_ID=YOUR_CLIENT_ID_HERE
 AUTH0_DOMAIN=mycompany.auth0.com
 ```
 
